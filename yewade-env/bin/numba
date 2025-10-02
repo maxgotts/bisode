@@ -1,8 +1,0 @@
-#!/Users/maxgotts/Desktop/Research/PhD/Research/Projects/Climate-induced evolution of acoustic traits/Yellow warbler detector/ultralytics_YOLO/yewade/yewade-env/bin/python3.12
-# -*- coding: UTF-8 -*-
-from __future__ import print_function, division, absolute_import
-
-from numba.misc.numba_entry import main
-
-if __name__ == "__main__":
-    main()

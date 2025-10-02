@@ -1,0 +1,10 @@
+#!/bin/sh
+'''exec' "/Users/maxgotts/Desktop/Research/PhD/Research/Projects/Climate-induced evolution of acoustic traits/Yellow warbler detector/ultralytics_YOLO/yewade/yewade-env/bin/python3.12" "$0" "$@"
+' '''
+# -*- coding: utf-8 -*-
+import re
+import sys
+from onnx.backend.test.cmd_tools import main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(main())
